@@ -1,0 +1,5 @@
+SERVER = "mysql-ru-r1.joinserver.xyz"
+PORT = 3306
+DATABASE = "s482226_NKEiVT1"
+USERNAME = "u482226_o4qt9RiQhc"
+PASSWORD = "NMk@MLaiVKp.sK13Z26kA@6J"
